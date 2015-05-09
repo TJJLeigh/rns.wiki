@@ -35,7 +35,7 @@ public void connect(){
 }
 ```
 
-In our connect() function, we start by telling java which driver to use to connect to the database; in this case it's "com.mysql.jdbc.driver". Next we establish the database connection by telling the drive manager to connect to the database at localhost (your computer). The next lines send a query to the database and print the results from the "name" column. This isn't exactly what we want, but you can probably figure out how to turn all these strings into Person objects. If you want to see how I did it, you can see my code [here](https://github.com/TJJLeigh/rns/blob/master/src/com/rns/dal/BMIDAL.java) or you can have a look at what Brian made [here](https://github.com/r6brian/rns/blob/master/src/com/rns/dataaccess/BMIDAL.java).
+In our connect() function, we start by telling java which driver to use to connect to the database; in this case it's "com.mysql.jdbc.driver". Next we establish the database connection by telling the drive manager to connect to the database at localhost (your computer). The next lines send a query to the database and print the results from the "name" column. This isn't exactly what we want, but you can probably figure out how to turn all these strings into Person objects. If you want to see how I did it, you can see my code [here](https://github.com/TJJLeigh/rns/blob/master/src/com/rns) or you can have a look at what Brian made [here](https://github.com/r6brian/rns/blob/master/src/com/rns/dataaccess/BMIDAL.java).
 
 Resources I used to make this: 
 [http://mrbool.com/how-to-connect-with-mysql-database-using-java/25440](http://mrbool.com/how-to-connect-with-mysql-database-using-java/25440)
