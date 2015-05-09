@@ -4,8 +4,8 @@ Once you've added the file to your library, the fun part begins. Create a new fo
 
 To start, you need to initialize some variables:
 
-    `Connection databaseConnection;`
-    `String connectionHost = "jdbc:mysql://localhost:3306/";`
-    `String databaseName = "rns"; //If you named your schema something else, you have to use that name`
-    `String userName = "YOUR USERNAME HERE";`
-    `String passWord = "YOUR PASSWORD HERE";`
+`Connection databaseConnection;`
+`String connectionHost = "jdbc:mysql://localhost:3306/";`
+`String databaseName = "rns"; //If you named your schema something else, you have to use that name`
+`String userName = "YOUR USERNAME HERE";`
+`String passWord = "YOUR PASSWORD HERE";`
